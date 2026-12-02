@@ -1,57 +1,57 @@
 {
-  "updated": "2026-12-02T05:16:07.448Z",
+  "updated": "2026-12-02T22:17:24.519Z",
   "indices": [
     {
       "code": "sh000001",
       "name": "じ",
-      "price": 3675.187,
-      "change": 0.601236305754715,
-      "changeAmount": 21.964500000000044,
+      "price": 3667.7551,
+      "change": 0.3978022143463751,
+      "changeAmount": 14.532600000000002,
       "open": 3655.2457,
-      "high": 3675.187,
+      "high": 3682.5842,
       "low": 3649.2334,
-      "volume": 321734161,
-      "amount": 564700257850,
-      "time": "2026-12-02 13:15:59"
+      "volume": 478782352,
+      "amount": 835437352073,
+      "time": "2026-12-02 15:35:57"
     },
     {
       "code": "sz399001",
       "name": "",
-      "price": 11100.232,
-      "change": 0.8978172804170721,
-      "changeAmount": 98.77299999999923,
+      "price": 11062.434,
+      "change": 0.5542446688207313,
+      "changeAmount": 60.974999999998545,
       "open": 11046.886,
-      "high": 11136.203,
+      "high": 11140.059,
       "low": 10946.992,
-      "volume": 43238086243,
-      "amount": 681520003348.599,
-      "time": "2026-12-02 13:16:00"
+      "volume": 62128588559,
+      "amount": 982838230519.67,
+      "time": "2026-12-02 15:00:03"
     },
     {
       "code": "sz399006",
       "name": "谍",
-      "price": 2499.249,
-      "change": 1.2213801672841553,
-      "changeAmount": 30.156999999999698,
+      "price": 2484.3,
+      "change": 0.6159349266856028,
+      "changeAmount": 15.208000000000084,
       "open": 2485.796,
       "high": 2513.283,
       "low": 2448.144,
-      "volume": 13570579705,
-      "amount": 332595437130.13,
-      "time": "2026-12-02 13:16:00"
+      "volume": 19586219892,
+      "amount": 484652363242.92,
+      "time": "2026-12-02 15:00:03"
     },
     {
       "code": "sh000688",
       "name": "�50",
-      "price": 1411.7209,
-      "change": 2.919076271770291,
-      "changeAmount": 40.04040000000009,
+      "price": 1397.7426,
+      "change": 1.9000124300083072,
+      "changeAmount": 26.0621000000001,
       "open": 1385.9437,
-      "high": 1411.7209,
+      "high": 1414.8993,
       "low": 1366.0677,
-      "volume": 6567743,
-      "amount": 77874790483,
-      "time": "2026-12-02 13:16:00"
+      "volume": 10280497,
+      "amount": 116803601323,
+      "time": "2026-12-02 15:35:39"
     }
   ],
   "sectors": [],
@@ -59,14 +59,14 @@
     {
       "code": "sh688845",
       "name": "N傲拓",
-      "price": 88,
-      "change": 384.048,
-      "changeAmount": 69.82,
+      "price": 73.47,
+      "change": 304.125,
+      "changeAmount": 55.29,
       "open": 80,
       "high": 99.3,
       "low": 68.11,
-      "volume": 19154780,
-      "turnover": 1422868222
+      "volume": 23040406,
+      "turnover": 1724495697
     },
     {
       "code": "bj920092",
@@ -77,8 +77,8 @@
       "open": 32.87,
       "high": 39.94,
       "low": 32.21,
-      "volume": 9129651,
-      "turnover": 318495644
+      "volume": 9265042,
+      "turnover": 323903161
     },
     {
       "code": "bj920564",
@@ -89,8 +89,8 @@
       "open": 12.22,
       "high": 15.67,
       "low": 12.22,
-      "volume": 6977973,
-      "turnover": 102689990
+      "volume": 7152608,
+      "turnover": 105426520
     },
     {
       "code": "sz300366",
@@ -101,8 +101,20 @@
       "open": 6.35,
       "high": 7.19,
       "low": 6.35,
-      "volume": 105103718,
-      "turnover": 736514474
+      "volume": 106748818,
+      "turnover": 748342743
+    },
+    {
+      "code": "sh688386",
+      "name": "泛亚微透",
+      "price": 61.66,
+      "change": 20.008,
+      "changeAmount": 10.28,
+      "open": 51.98,
+      "high": 61.66,
+      "low": 51.98,
+      "volume": 12667900,
+      "turnover": 733207540
     },
     {
       "code": "sh688636",
@@ -113,8 +125,8 @@
       "open": 22.5,
       "high": 27,
       "low": 22.5,
-      "volume": 27407823,
-      "turnover": 665588279
+      "volume": 28165269,
+      "turnover": 686039321
     },
     {
       "code": "sz300270",
@@ -125,8 +137,8 @@
       "open": 7.87,
       "high": 9.36,
       "low": 7.81,
-      "volume": 21392459,
-      "turnover": 184288700
+      "volume": 22333559,
+      "turnover": 193097396
     },
     {
       "code": "sz300287",
@@ -137,8 +149,8 @@
       "open": 4,
       "high": 4.74,
       "low": 4,
-      "volume": 257089281,
-      "turnover": 1164689824
+      "volume": 284937417,
+      "turnover": 1296685650
     },
     {
       "code": "sz300541",
@@ -149,8 +161,8 @@
       "open": 9.62,
       "high": 11.34,
       "low": 9.6,
-      "volume": 55838943,
-      "turnover": 592586609
+      "volume": 58388990,
+      "turnover": 621504142
     },
     {
       "code": "sz300921",
@@ -161,20 +173,8 @@
       "open": 13.77,
       "high": 14.94,
       "low": 13.69,
-      "volume": 9615575,
-      "turnover": 141576416
-    },
-    {
-      "code": "sh688030",
-      "name": "山石网科",
-      "price": 17,
-      "change": 19.972,
-      "changeAmount": 2.83,
-      "open": 13.93,
-      "high": 17,
-      "low": 13.93,
-      "volume": 11218327,
-      "turnover": 180898666
+      "volume": 9746048,
+      "turnover": 143525682
     }
   ],
   "losers": [
@@ -187,208 +187,117 @@
       "open": 6.38,
       "high": 6.38,
       "low": 6.38,
-      "volume": 2464600,
-      "turnover": 15724148
+      "volume": 3035200,
+      "turnover": 19364576
     },
     {
-      "code": "sh688246",
-      "name": "嘉和美康",
-      "price": 11.02,
-      "change": -9.3,
-      "changeAmount": -1.13,
-      "open": 11,
-      "high": 11.75,
-      "low": 10.62,
-      "volume": 10144505,
-      "turnover": 111988721
+      "code": "sz300044",
+      "name": "*ST赛为",
+      "price": 2.04,
+      "change": -8.929,
+      "changeAmount": -0.2,
+      "open": 1.9,
+      "high": 2.3,
+      "low": 1.81,
+      "volume": 163336253,
+      "turnover": 324951274
     },
     {
       "code": "sz000056",
       "name": "*ST皇庭",
-      "price": 1.97,
-      "change": -9.217,
-      "changeAmount": -0.2,
+      "price": 1.98,
+      "change": -8.756,
+      "changeAmount": -0.19,
       "open": 2.18,
       "high": 2.24,
-      "low": 1.96,
-      "volume": 43679479,
-      "turnover": 91014676
+      "low": 1.95,
+      "volume": 67690079,
+      "turnover": 138546529
     },
     {
-      "code": "sz002548",
-      "name": "金新农",
-      "price": 4.31,
-      "change": -8.879,
-      "changeAmount": -0.42,
-      "open": 4.27,
-      "high": 4.57,
-      "low": 4.26,
-      "volume": 124369461,
-      "turnover": 542123897
+      "code": "sh688246",
+      "name": "嘉和美康",
+      "price": 11.15,
+      "change": -8.23,
+      "changeAmount": -1,
+      "open": 11,
+      "high": 11.75,
+      "low": 10.62,
+      "volume": 13101582,
+      "turnover": 144719680
     },
     {
-      "code": "sz001358",
-      "name": "兴欣新材",
-      "price": 29.78,
-      "change": -8.285,
-      "changeAmount": -2.69,
-      "open": 31.44,
-      "high": 32.92,
-      "low": 29.22,
-      "volume": 11069288,
-      "turnover": 336672008
+      "code": "sz000826",
+      "name": "*ST启环",
+      "price": 0.79,
+      "change": -8.14,
+      "changeAmount": -0.07,
+      "open": 0.77,
+      "high": 0.9,
+      "low": 0.77,
+      "volume": 241246585,
+      "turnover": 192933387
     },
     {
-      "code": "sz002872",
-      "name": "天圣制药",
-      "price": 8.58,
-      "change": -7.643,
-      "changeAmount": -0.71,
-      "open": 9.25,
-      "high": 9.26,
-      "low": 8.36,
-      "volume": 65185243,
-      "turnover": 569373860
+      "code": "sh688033",
+      "name": "*ST天宜",
+      "price": 3.43,
+      "change": -7.796,
+      "changeAmount": -0.29,
+      "open": 3.73,
+      "high": 3.73,
+      "low": 3.4,
+      "volume": 11541893,
+      "turnover": 40368443
+    },
+    {
+      "code": "sh600156",
+      "name": "华升股份",
+      "price": 8.77,
+      "change": -7.781,
+      "changeAmount": -0.74,
+      "open": 9.31,
+      "high": 9.59,
+      "low": 8.71,
+      "volume": 72686046,
+      "turnover": 651319122
     },
     {
       "code": "sz002241",
       "name": "歌尔股份",
-      "price": 21.94,
-      "change": -7.582,
-      "changeAmount": -1.8,
+      "price": 21.9,
+      "change": -7.751,
+      "changeAmount": -1.84,
       "open": 24,
       "high": 24,
       "low": 21.5,
-      "volume": 168406079,
-      "turnover": 3768765945
+      "volume": 210404342,
+      "turnover": 4692263614
     },
     {
-      "code": "sh601188",
-      "name": "龙江交通",
-      "price": 3.54,
-      "change": -7.572,
-      "changeAmount": -0.29,
-      "open": 3.65,
-      "high": 3.69,
-      "low": 3.5,
-      "volume": 156032410,
-      "turnover": 560729605
+      "code": "sz001358",
+      "name": "兴欣新材",
+      "price": 30.05,
+      "change": -7.453,
+      "changeAmount": -2.42,
+      "open": 31.44,
+      "high": 32.92,
+      "low": 29.22,
+      "volume": 14565635,
+      "turnover": 440853100
     },
     {
-      "code": "sh603739",
-      "name": "蔚蓝生物",
-      "price": 12.95,
-      "change": -7.102,
-      "changeAmount": -0.99,
-      "open": 13.28,
-      "high": 13.6,
-      "low": 12.55,
-      "volume": 25907088,
-      "turnover": 332139611
-    },
-    {
-      "code": "sz000530",
-      "name": "冰山冷热",
-      "price": 13.37,
-      "change": -7.024,
-      "changeAmount": -1.01,
-      "open": 13.2,
-      "high": 14.59,
-      "low": 12.99,
-      "volume": 141453682,
-      "turnover": 1939081032
+      "code": "sz000691",
+      "name": "亚太实业",
+      "price": 6.06,
+      "change": -6.912,
+      "changeAmount": -0.45,
+      "open": 6.41,
+      "high": 6.54,
+      "low": 6.02,
+      "volume": 13311882,
+      "turnover": 82357189
     }
   ],
-  "news": [
-    {
-      "title": "50元和20万元存银行利率一样 大额存单高息标签褪色",
-      "intro": "记者：郭聪聪 大额存单又回来了，但“高息滤镜”已经明显褪色。 近期，中国人民银行发布《大额存单管理办法》，将个人大额存单门槛降至10万元并拓宽转让渠道...",
-      "url": "https://finance.sina.cn/bank/yhgd/2026-12-02/detail-inkatmfi2594087.d.html",
-      "time": "1796188189"
-    },
-    {
-      "title": "电子布12月涨价落地 产业链上市公司回应",
-      "intro": "据中证报，有消息称，电子布12月涨价落地。厚布和薄布价差持续扩大。依据市场消息，7628厚布12月每米涨1元至1.5元，以11月约14.6元/米的基准价测算...",
-      "url": "https://finance.sina.cn/2026-12-02/detail-inkatmfk9370410.d.html",
-      "time": "1796188025"
-    },
-    {
-      "title": "政策底夯实，卫星仓位怎么配？国泰创业板软件ETF联接十问十答",
-      "intro": "国泰创业板软件ETF联接基金（A类：029984；C类：029986）将于2026年12月2日起公开发售。产品有何特点？为何在当前时点布局创业板软件？适合哪些投资者购买？",
-      "url": "https://finance.sina.cn/2026-12-02/detail-inkatmfn9572426.d.html",
-      "time": "1796187563"
-    },
-    {
-      "title": "独家 | 智元机器人开启新一轮融资，机构争抢融资份额，预计2027年赴港IPO",
-      "intro": "文/新浪财经上海站 陈秀颖 12月1日，新浪财经获悉，智元机器人近期正在密集推进多轮融资。 智元机器人于今年12月正在推进新一轮战略融资，估值达600亿元...",
-      "url": "https://finance.sina.cn/2026-12-02/detail-inkatmfk9361949.d.html",
-      "time": "1796187534"
-    },
-    {
-      "title": "想投诉企业该去哪个途径最方便？六种渠道照着挑",
-      "intro": "渠道看起来很多，真正要用的时候却不知道怎么挑：有的说打12315，有的说找平台，有的说要发到网上才有回应。其实“方便”没有统一答案，关键是你的纠纷属于哪一类...",
-      "url": "https://finance.sina.cn/consume/shxf/2026-12-02/detail-inkatexh7003832.d.html",
-      "time": "1796187411"
-    },
-    {
-      "title": "巩俐与优酷达成深度合作：首次出演剧集并担任创意总监",
-      "intro": "新浪科技讯 12月2日午间消息，优酷官宣携手巩俐共同打造其首部剧集作品，巩俐为领衔主演并担任创意总监。据介绍，该剧讲述一个关于母子情感关系的故事...",
-      "url": "https://finance.sina.cn/china/gncj/2026-12-02/detail-inkatmfe6902217.d.html",
-      "time": "1796186272"
-    },
-    {
-      "title": "富瑞：康方生物维持“买入”评级 目标价226港元",
-      "intro": "富瑞发布研报称，康方生物（09926）依沃西联合化疗对比帕博利珠联合化疗，用于一线治疗鳞状NSCLC的全球三期H3研究数据显示，无进展生存期（PFS）改善达统计学显著和临床获...",
-      "url": "https://finance.sina.cn/hkstock/ggpj/2026-12-02/detail-inkatexq9691248.d.html",
-      "time": "1796186099"
-    },
-    {
-      "title": "富瑞：内地电讯商维持高股息回报 列中国通信服务为行业首选",
-      "intro": "富瑞发布研报称，将中国通信服务（00552）评级由“持有”上调至“买入”，看好其派息承诺提高，列为首选股，目标价由4.24港元升至4.3港元。",
-      "url": "https://finance.sina.cn/hkstock/ggpj/2026-12-02/detail-inkatexh7031176.d.html",
-      "time": "1796186093"
-    },
-    {
-      "title": "元点科技全球首发Matrix OS 1.0",
-      "intro": "新浪科技讯 12月2日中午消息，元点科技在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会，全球首发面向物理AI的操作系统级平台Matrix OS 1.0...",
-      "url": "https://finance.sina.cn/china/gncj/2026-12-02/detail-inkatexq9690620.d.html",
-      "time": "1796186049"
-    },
-    {
-      "title": "豆瓣回应实名传闻：实名制要求没有变化，原则上仅需手机号认证",
-      "intro": " 新浪科技讯 12月2日午间消息，今日，有市场消息传出，豆瓣将新增后台实名，一证最多捆绑3个账号。其后，“曝豆瓣要实名了”等话题登上热搜。",
-      "url": "https://finance.sina.cn/china/gncj/2026-12-02/detail-inkatexh7029538.d.html",
-      "time": "1796185969"
-    },
-    {
-      "title": "“股神”落幕 回顾巴菲特十大经典投资语录",
-      "intro": "北京时间12月2日早间消息，伯克希尔哈撒韦公司公告，传奇投资者、前首席执行官沃伦·巴菲特已于96岁高龄去世。 一图回顾巴菲特的十大经典投资语录。",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-02/detail-inkatexq9689355.d.html",
-      "time": "1796185957"
-    },
-    {
-      "title": "小红书：将打击利用点点进行GEO违规营销",
-      "intro": "新浪科技讯 12月2日午间消息，今日，小红书薯管家发布关于打击利用点点进行GEO违规营销的公告。 小红书表示，“平台致力于让用户通过点点获取真实、可信的信息。",
-      "url": "https://finance.sina.cn/china/gncj/2026-12-02/detail-inkatexn9472847.d.html",
-      "time": "1796185816"
-    },
-    {
-      "title": "比亚迪李云飞发文悼念巴菲特：痛失了一位良师益友，致敬长期主义",
-      "intro": "新浪科技讯 12月2日中午消息，伯克希尔·哈撒韦公司宣布，公司荣誉董事长沃伦·E·巴菲特于今日安详离世，享年96岁。 比亚迪集团品牌及公关处总经理李云飞发文...",
-      "url": "https://finance.sina.cn/china/gncj/2026-12-02/detail-inkatexq9684485.d.html",
-      "time": "1796185480"
-    },
-    {
-      "title": "A股上市银行信披成绩单：24家获评A，民生、南京银行等4家提级，交行、光大降至B级",
-      "intro": "记者安震 近日，沪深交易所陆续公布上市公司2025年至2026年度信息披露工作评价结果。据界面新闻梳理，42家A股上市银行中，24家获评A级，18家获评B级，全部处于B级及以上。",
-      "url": "https://finance.sina.cn/2026-12-02/detail-inkatexq9679324.d.html",
-      "time": "1796184908"
-    },
-    {
-      "title": "港股午评：恒指跌1.1% 科指跌1.92% 科网股、汽车股普跌 芯片股逆势活跃",
-      "intro": "12月2日消息，港股三大指数集体下跌。截至午间收盘，恒生指数跌1.1%，报22550.64，恒生科技指数跌1.92%，国企指数跌1.34%。盘面上，科网股普跌，小米跌超3%...",
-      "url": "https://finance.sina.cn/hkstock/sckxjfx/2026-12-02/detail-inkatexn9449822.d.html",
-      "time": "1796184033"
-    }
-  ]
+  "news": []
 }
