@@ -1,57 +1,57 @@
 {
-  "updated": "2026-12-15T04:18:30.875Z",
+  "updated": "2026-12-15T19:57:07.290Z",
   "indices": [
     {
       "code": "sh000001",
       "name": "じ",
-      "price": 3626.5586,
-      "change": -0.16589838916364502,
-      "changeAmount": -6.026400000000194,
+      "price": 3627.5643,
+      "change": -0.13821287044900624,
+      "changeAmount": -5.0207000000000335,
       "open": 3615.5191,
-      "high": 3635.126,
+      "high": 3642.4305,
       "low": 3615.5191,
-      "volume": 283416377,
-      "amount": 400874761666,
-      "time": "2026-12-15 11:35:57"
+      "volume": 442483357,
+      "amount": 649506498290,
+      "time": "2026-12-15 15:43:57"
     },
     {
       "code": "sz399001",
       "name": "",
-      "price": 10704.915,
-      "change": -0.40900082780732777,
-      "changeAmount": -43.96299999999974,
+      "price": 10771.868,
+      "change": 0.21388278851057554,
+      "changeAmount": 22.98999999999978,
       "open": 10690.597,
-      "high": 10751.465,
+      "high": 10816.479,
       "low": 10637.373,
-      "volume": 33068577701,
-      "amount": 438156574727.081,
-      "time": "2026-12-15 11:35:12"
+      "volume": 50493070944,
+      "amount": 702039323837.882,
+      "time": "2026-12-15 15:00:03"
     },
     {
       "code": "sz399006",
       "name": "谍",
-      "price": 2309.352,
-      "change": -0.5721504098136653,
-      "changeAmount": -13.289000000000215,
+      "price": 2329.159,
+      "change": 0.28062881865944966,
+      "changeAmount": 6.518000000000029,
       "open": 2307.696,
-      "high": 2322.475,
+      "high": 2339.422,
       "low": 2289.031,
-      "volume": 8763879065,
-      "amount": 191029872149.5,
-      "time": "2026-12-15 11:35:27"
+      "volume": 13808364244,
+      "amount": 310105611881.05,
+      "time": "2026-12-15 15:00:03"
     },
     {
       "code": "sh000688",
       "name": "�50",
-      "price": 1341.5098,
-      "change": 0.6290413066632435,
-      "changeAmount": 8.385899999999992,
+      "price": 1343.804,
+      "change": 0.8011333380190722,
+      "changeAmount": 10.680100000000039,
       "open": 1317.1536,
       "high": 1355.2688,
       "low": 1316.9047,
-      "volume": 6550412,
-      "amount": 50035573056,
-      "time": "2026-12-15 11:36:00"
+      "volume": 10805629,
+      "amount": 82276309569,
+      "time": "2026-12-15 15:43:39"
     }
   ],
   "sectors": [],
@@ -65,8 +65,20 @@
       "open": 3.41,
       "high": 4.13,
       "low": 3.41,
-      "volume": 121403250,
-      "turnover": 485697269
+      "volume": 126939950,
+      "turnover": 508563840
+    },
+    {
+      "code": "sz301502",
+      "name": "华阳智能",
+      "price": 62.92,
+      "change": 20.008,
+      "changeAmount": 10.49,
+      "open": 52.3,
+      "high": 62.92,
+      "low": 51.71,
+      "volume": 6595745,
+      "turnover": 375916379
     },
     {
       "code": "sz301513",
@@ -77,107 +89,107 @@
       "open": 50.35,
       "high": 58.68,
       "low": 50.35,
-      "volume": 7838151,
-      "turnover": 437133442
+      "volume": 8025326,
+      "turnover": 448116871
     },
     {
-      "code": "sz301662",
-      "name": "宏工科技",
-      "price": 58.99,
-      "change": 15.531,
-      "changeAmount": 7.93,
-      "open": 50.6,
-      "high": 61,
-      "low": 50.43,
-      "volume": 5891332,
-      "turnover": 331892261
-    },
-    {
-      "code": "sh688778",
-      "name": "厦钨新能",
-      "price": 39.31,
-      "change": 14.473,
-      "changeAmount": 4.97,
-      "open": 34.05,
-      "high": 40.15,
-      "low": 33.99,
-      "volume": 16735875,
-      "turnover": 635658326
-    },
-    {
-      "code": "sz301502",
-      "name": "华阳智能",
-      "price": 59.7,
-      "change": 13.866,
-      "changeAmount": 7.27,
-      "open": 52.3,
-      "high": 61.2,
-      "low": 51.71,
-      "volume": 5287418,
-      "turnover": 294325107
-    },
-    {
-      "code": "sz301138",
-      "name": "华研精机",
-      "price": 26.58,
-      "change": 12.77,
-      "changeAmount": 3.01,
-      "open": 23.34,
-      "high": 27.77,
-      "low": 23.34,
-      "volume": 5017684,
-      "turnover": 132098673
+      "code": "sz300567",
+      "name": "精测电子",
+      "price": 133.49,
+      "change": 15.177,
+      "changeAmount": 17.59,
+      "open": 115.59,
+      "high": 135,
+      "low": 114.02,
+      "volume": 19451733,
+      "turnover": 2426526153
     },
     {
       "code": "sz301667",
       "name": "纳百川",
-      "price": 41.74,
-      "change": 11.903,
-      "changeAmount": 4.44,
+      "price": 42.9,
+      "change": 15.013,
+      "changeAmount": 5.6,
       "open": 37.04,
       "high": 44.76,
       "low": 36.89,
-      "volume": 4776949,
-      "turnover": 202878049
+      "volume": 5877516,
+      "turnover": 249765642
     },
     {
-      "code": "bj920690",
-      "name": "捷众科技",
-      "price": 21.9,
-      "change": 11.678,
-      "changeAmount": 2.29,
-      "open": 19.88,
-      "high": 22.66,
-      "low": 19.61,
-      "volume": 7434256,
-      "turnover": 160162806
+      "code": "sz301662",
+      "name": "宏工科技",
+      "price": 58.6,
+      "change": 14.767,
+      "changeAmount": 7.54,
+      "open": 50.6,
+      "high": 61,
+      "low": 50.43,
+      "volume": 7409702,
+      "turnover": 421123359
     },
     {
-      "code": "sz300046",
-      "name": "台基股份",
-      "price": 24.44,
-      "change": 11.344,
-      "changeAmount": 2.49,
-      "open": 21.66,
-      "high": 25.7,
-      "low": 21.66,
-      "volume": 20028438,
-      "turnover": 472325474
+      "code": "sh688778",
+      "name": "厦钨新能",
+      "price": 39.23,
+      "change": 14.24,
+      "changeAmount": 4.89,
+      "open": 34.05,
+      "high": 40.49,
+      "low": 33.99,
+      "volume": 22061760,
+      "turnover": 846085165
+    },
+    {
+      "code": "sz301661",
+      "name": "猎奇智能",
+      "price": 499,
+      "change": 13.592,
+      "changeAmount": 59.71,
+      "open": 438.88,
+      "high": 515,
+      "low": 438.6,
+      "volume": 4263723,
+      "turnover": 2037393373
     },
     {
       "code": "sh688560",
       "name": "明冠新材",
-      "price": 11.52,
-      "change": 10.134,
-      "changeAmount": 1.06,
+      "price": 11.79,
+      "change": 12.715,
+      "changeAmount": 1.33,
       "open": 10.5,
-      "high": 11.87,
+      "high": 12.3,
       "low": 10.48,
-      "volume": 11335725,
-      "turnover": 128265012
+      "volume": 16357690,
+      "turnover": 187954065
+    },
+    {
+      "code": "sz300258",
+      "name": "精锻科技",
+      "price": 11.49,
+      "change": 12.647,
+      "changeAmount": 1.29,
+      "open": 10.67,
+      "high": 12.12,
+      "low": 10.5,
+      "volume": 111468730,
+      "turnover": 1234814383
     }
   ],
   "losers": [
+    {
+      "code": "sz300027",
+      "name": "ST华谊",
+      "price": 1.02,
+      "change": -20.313,
+      "changeAmount": -0.26,
+      "open": 1.27,
+      "high": 1.27,
+      "low": 1.02,
+      "volume": 164662435,
+      "turnover": 175711844
+    },
     {
       "code": "sh688130",
       "name": "*ST晶华",
@@ -187,208 +199,196 @@
       "open": 11.43,
       "high": 11.43,
       "low": 11.43,
-      "volume": 26082,
-      "turnover": 298117
-    },
-    {
-      "code": "sz300363",
-      "name": "博腾股份",
-      "price": 21.31,
-      "change": -16.725,
-      "changeAmount": -4.28,
-      "open": 25.37,
-      "high": 25.37,
-      "low": 20.65,
-      "volume": 31495331,
-      "turnover": 678943691
-    },
-    {
-      "code": "sh688511",
-      "name": "天微电子",
-      "price": 11.46,
-      "change": -16.715,
-      "changeAmount": -2.3,
-      "open": 11.89,
-      "high": 12.7,
-      "low": 11.38,
-      "volume": 5198998,
-      "turnover": 62116307
+      "volume": 37641,
+      "turnover": 430237
     },
     {
       "code": "sz301391",
       "name": "卡莱特",
-      "price": 62.51,
-      "change": -16.542,
-      "changeAmount": -12.39,
+      "price": 60.72,
+      "change": -18.932,
+      "changeAmount": -14.18,
       "open": 73.81,
       "high": 74.85,
-      "low": 62,
-      "volume": 10616108,
-      "turnover": 711130612
-    },
-    {
-      "code": "sz300027",
-      "name": "ST华谊",
-      "price": 1.07,
-      "change": -16.406,
-      "changeAmount": -0.21,
-      "open": 1.27,
-      "high": 1.27,
-      "low": 1.02,
-      "volume": 95960241,
-      "turnover": 104553632
-    },
-    {
-      "code": "sz300686",
-      "name": "智动力",
-      "price": 14.75,
-      "change": -15.23,
-      "changeAmount": -2.65,
-      "open": 17.4,
-      "high": 17.75,
-      "low": 14.75,
-      "volume": 25665595,
-      "turnover": 397926389
-    },
-    {
-      "code": "sh688066",
-      "name": "*ST航图",
-      "price": 1.29,
-      "change": -14,
-      "changeAmount": -0.21,
-      "open": 1.55,
-      "high": 1.56,
-      "low": 1.28,
-      "volume": 23820029,
-      "turnover": 32550681
+      "low": 60.31,
+      "volume": 15511262,
+      "turnover": 1011734126
     },
     {
       "code": "sh688489",
       "name": "三未信安",
-      "price": 41.04,
-      "change": -13.29,
-      "changeAmount": -6.29,
+      "price": 39.7,
+      "change": -16.121,
+      "changeAmount": -7.63,
       "open": 46.77,
       "high": 48.26,
-      "low": 40.8,
-      "volume": 10922030,
-      "turnover": 484114238
+      "low": 39.48,
+      "volume": 16812736,
+      "turnover": 723174401
     },
     {
-      "code": "sz300594",
-      "name": "ST朗进",
-      "price": 11.25,
-      "change": -13.194,
-      "changeAmount": -1.71,
-      "open": 11.4,
-      "high": 11.6,
-      "low": 11.17,
-      "volume": 4098700,
-      "turnover": 46534022
+      "code": "sz300363",
+      "name": "博腾股份",
+      "price": 21.6,
+      "change": -15.592,
+      "changeAmount": -3.99,
+      "open": 25.37,
+      "high": 25.37,
+      "low": 20.65,
+      "volume": 40089016,
+      "turnover": 865600056
     },
     {
-      "code": "sz301322",
-      "name": "绿通科技",
-      "price": 37.7,
-      "change": -12.731,
-      "changeAmount": -5.5,
-      "open": 43.29,
-      "high": 43.8,
-      "low": 37.53,
-      "volume": 4461706,
-      "turnover": 178290764
+      "code": "sz300686",
+      "name": "智动力",
+      "price": 14.72,
+      "change": -15.402,
+      "changeAmount": -2.68,
+      "open": 17.4,
+      "high": 17.75,
+      "low": 14.16,
+      "volume": 36444356,
+      "turnover": 553712240
+    },
+    {
+      "code": "bj920092",
+      "name": "汉鑫科技",
+      "price": 35.2,
+      "change": -14.894,
+      "changeAmount": -6.16,
+      "open": 41.06,
+      "high": 41.95,
+      "low": 34.04,
+      "volume": 7297771,
+      "turnover": 270006129
+    },
+    {
+      "code": "sh688066",
+      "name": "*ST航图",
+      "price": 1.28,
+      "change": -14.667,
+      "changeAmount": -0.22,
+      "open": 1.55,
+      "high": 1.56,
+      "low": 1.22,
+      "volume": 40471571,
+      "turnover": 53518278
+    },
+    {
+      "code": "sz300198",
+      "name": "*ST纳川",
+      "price": 1.34,
+      "change": -14.103,
+      "changeAmount": -0.22,
+      "open": 1.57,
+      "high": 1.57,
+      "low": 1.26,
+      "volume": 29183339,
+      "turnover": 41104748
+    },
+    {
+      "code": "sh688511",
+      "name": "天微电子",
+      "price": 11.82,
+      "change": -14.099,
+      "changeAmount": -1.94,
+      "open": 11.89,
+      "high": 12.7,
+      "low": 11.28,
+      "volume": 7719457,
+      "turnover": 91233830
     }
   ],
   "news": [
     {
-      "title": "印度新股表现大幅跑赢大盘 市场看好2027年IPO募资续创新高",
-      "intro": " 据统计数据显示，在印度IPO创纪录的今年，募资规模达1亿美元以上的新股中，超过四分之三实现了两位数的累计涨幅，大幅跑赢同期下跌约1%的基准NSE Nifty 50指数。",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-15/detail-inkeermr4482765.d.html",
-      "time": "1797308175"
+      "title": "俄罗斯外长拉夫罗夫证实美国拒绝接收装载俄罗斯柴油的油轮",
+      "intro": "俄罗斯外交部长拉夫罗夫证实，美国拒绝接收装载俄罗斯柴油的油轮，这些柴油是根据两国领导人达成的协议出口的。 拉夫罗夫在迈阿密举行的新闻发布会上发表上述言论。",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-16/detail-inkehcpa7195207.d.html",
+      "time": "1797364337"
     },
     {
-      "title": "23家银行中期分红合计超2600亿落地！红利低波ETF华泰柏瑞（512890）近5年回报超62%",
-      "intro": "12月15日，市场震荡调整，三大股指半日收跌，沪指跌0.17%，创指跌0.57%。在此背景下，红利低波ETF华泰柏瑞（512890）涨0.16%，报1.253元，换手率1.10%，半日成交额3...",
-      "url": "https://finance.sina.cn/fund/jjyc/2026-12-15/detail-inkeermt2187510.d.html",
-      "time": "1797307958"
+      "title": "英伟达向甲骨文提供157亿美元供应商融资",
+      "intro": "消息人士称，甲骨文获得的157亿美元供应商融资由英伟达提供。 甲骨文上财季云基础设施业务收入增长逾一倍 超过预期，股价大涨10%。",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-16/detail-inkehcph1376082.d.html",
+      "time": "1797364116"
     },
     {
-      "title": "知情人士：KKR正考虑出售价值10亿美元的亚洲学校集团股权",
-      "intro": " 据知情人士透露，KKR集团（KKR &amp; Co．）正在探索出售其持有的东南亚K-12国际学校运营商泰莱学校（Taylor’s Schools）的少数股权。",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-15/detail-inkeermr4478492.d.html",
-      "time": "1797307849"
+      "title": "纽约汇市：美国PPI数据公布后美元持稳 日元徘徊于162附近",
+      "intro": " 美元兑多数G-10货币回吐涨幅后日内持稳，美国生产者价格数据喜忧参半，未能为市场判断美联储明年的加息步伐提供明确线索。",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-16/detail-inkehcpc9431551.d.html",
+      "time": "1797363975"
     },
     {
-      "title": "港股午评：恒指跌1.24% 科指跌1.56% 科网股普跌 锂电池股走弱",
-      "intro": "12月15日消息，港股三大指数集体下跌。截至午间收盘，恒生指数跌1.24%，报22056.41，恒生科技指数跌1.56%，国企指数跌0.87%。盘面上，科网股普跌，百度、阿里...",
-      "url": "https://finance.sina.cn/hkstock/sckxjfx/2026-12-15/detail-inkeermp2658955.d.html",
-      "time": "1797307233"
+      "title": "纽约联储行长威廉姆斯称美联储需进一步加息以遏制通胀",
+      "intro": "纽约联储行长约翰·威廉姆斯表示，美联储需要进一步加息，以遏制过高的通胀。 “近期数据证实，通胀的潜在趋势尚未朝着期望的方向发展，与此同时，经济非但没有放缓...",
+      "url": "https://finance.sina.cn/china/gjcj/2026-12-16/detail-inkehcpa7170427.d.html",
+      "time": "1797360183"
     },
     {
-      "title": "前高盛合伙人因失去金主将关闭对冲基金Pamalican",
-      "intro": "知情人士透露，前高盛集团合伙人杰米·古德曼（Jamie Goodman）第二次失去了其对冲基金的关键支持者。当前，市场对人工智能的担忧加剧引发市场动荡...",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-15/detail-inkeermt2176089.d.html",
-      "time": "1797307140"
+      "title": "纽约联储行长威廉姆斯称美联储需进一步加息以遏制通胀",
+      "intro": "纽约联储行长约翰·威廉姆斯表示，美联储需要进一步加息，以遏制过高的通胀。“近期数据证实，通胀的潜在趋势尚未朝着期望的方向发展，与此同时，经济非但没有放缓...",
+      "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehcpc9405558.d.html",
+      "time": "1797359753"
     },
     {
-      "title": "中信证券：纳真科技首予“买入”评级 目标价40.5港元",
-      "intro": "中信证券发布研报称，首次覆盖纳真科技（09856），给予“买入”评级，目标价40.5港元。该行预计公司2026—2028年归母净利分别为11.0/37.0/65.1亿元...",
-      "url": "https://finance.sina.cn/hkstock/ggpj/2026-12-15/detail-inkeermr4468608.d.html",
-      "time": "1797307130"
+      "title": "OpenAI奥特曼呼吁美国出台联邦层面AI监管",
+      "intro": "OpenAI首席执行官奥特曼正敦促华盛顿建立全国性人工智能安全标准，监管应从模型开发阶段开始，而非仅在部署之后进行。 奥特曼与OpenAI总裁布罗克曼正与议员及特朗普政府会...",
+      "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehcph1330702.d.html",
+      "time": "1797357995"
     },
     {
-      "title": "招银国际：瀚天天成给予“买入”评级 目标价161.18港元",
-      "intro": "招银国际发布研报称，给予瀚天天成（02726）目标价161.18港元，投资评级为“买入”。 该行指，瀚天天成于12月14日盘后发布自愿性公告称，该公司2027年订单需求旺盛...",
-      "url": "https://finance.sina.cn/hkstock/ggpj/2026-12-15/detail-inkeermp2657052.d.html",
-      "time": "1797307110"
+      "title": "欧洲债市：德国国债下跌 英国国债上涨 收益率曲线趋陡",
+      "intro": "德国国债收益率曲线小幅熊市陡峭化，10年期德债结束2月以来最长连涨走势。欧盟债券表现逊于欧元区成员国债券，此前欧盟周一宣布计划于2027年上半年发行至多1100亿欧元债券...",
+      "url": "https://finance.sina.cn/china/gjcj/2026-12-16/detail-inkehcnz1926313.d.html",
+      "time": "1797357594"
     },
     {
-      "title": "中信证券：四环医药维持“买入”评级 目标价0.90港元",
-      "intro": "中信证券发布研报称，给予四环医药（00460）目标价0.9港元，维持“买入”评级。该行维持公司2026-2028年收入预测27.1/32.5/37.7亿元人民币；及2026-2028年归属净利预测5.",
-      "url": "https://finance.sina.cn/hkstock/ggpj/2026-12-15/detail-inkeermp2656988.d.html",
-      "time": "1797307102"
+      "title": "大众薪酬谈判破裂，1月工会罢工风险上升",
+      "intro": "大众汽车与德国金属工业工会（IG Metall）周二就薪酬及工作条件谈判未能达成一致。这家欧洲最大车企正推进深度降本，本次谈判失利增加了明年1月预警罢工的可能性。",
+      "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkefxfe7275494.d.html",
+      "time": "1797356233"
     },
     {
-      "title": "野村证券：受美联储政策及市场情绪影响，美国收益率曲线关键部分面临再次倒挂风险",
-      "intro": "野村证券表示，目前没有任何因素能阻止美国2年期与10年期国债收益率曲线再次出现倒挂。 野村驻悉尼的策略师安德鲁·蒂斯赫斯特（Andrew Ticehurst）表示：“在短端方面...",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-15/detail-inkeermp2655535.d.html",
-      "time": "1797306952"
+      "title": "高盛料登顶美国股权融资承销榜 行业承销费收入不及纪录高点",
+      "intro": "随着人工智能（AI）热潮推动融资交易规模扩大，高盛集团有望在2026年美国股权资本市场承销业务中拔得头筹。 截至12月14日，在彭博涵盖美国首次公开募股（IPO）...",
+      "url": "https://finance.sina.cn/china/gjcj/2026-12-16/detail-inkefxff9512406.d.html",
+      "time": "1797356053"
     },
     {
-      "title": "韩国推出由政府支持的免费AI智能体，供公众使用",
-      "intro": "韩国周二正式上线了三款人工智能（AI）智能体，这是政府一项旨在让全民免费使用人工智能的计划的一部分。 这些服务由韩国科技信息通信部主导...",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-15/detail-inkeermp2649378.d.html",
-      "time": "1797306500"
+      "title": "Anthropic、OpenAI、Meta联手破获关联俄罗斯的招募行动",
+      "intro": "Anthropic、OpenAI以及Meta联合阻断一项关联俄罗斯、针对援乌相关人员的招募行动。Anthropic认定，这家名为Skala Technologies LLC的公司是该欺骗性招募活动的幕",
+      "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkefxfc2045127.d.html",
+      "time": "1797355758"
     },
     {
-      "title": "机构：赚钱效应扩散仍有空间，反弹宜“步步为营”，可借道沪深300ETF华泰柏瑞（510300）低位布局核心资产",
-      "intro": "12月15日，截止午盘，沪深300ETF华泰柏瑞（510300）跌0.29%，成交额22.98亿元。重仓股涨跌互现，上涨方面，美的集团领涨，新易盛、长江电力跟涨。下跌方面...",
-      "url": "https://finance.sina.cn/2026-12-15/detail-inkeermr4456449.d.html",
-      "time": "1797306382"
+      "title": "欧洲股市四连跌 建筑及银行股表现落后",
+      "intro": "欧洲股市连续第四个交易日下跌，建筑和银行等经济敏感板块表现最差。 斯托克欧洲600指数收跌1.2%。阿斯麦和西门子分别下跌1.4%和3.1%，成为拖累该指数的主要个股。",
+      "url": "https://finance.sina.cn/china/gjcj/2026-12-16/detail-inkefxff9507909.d.html",
+      "time": "1797355267"
     },
     {
-      "title": "AI热潮催生“科技美元” 也埋下新的隐患",
-      "intro": "亚洲人工智能（AI）热潮积累的财富，正在催生现代版的“石油美元”，但也可能成为美元的潜在风险来源。 在1970年代，海湾地区的石油财富帮助巩固了美元的全球主导地位。",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-15/detail-inkeermt2162588.d.html",
-      "time": "1797306314"
+      "title": "摩根大通将明年末标普500指数目标位下调至7700点 创华尔街最低",
+      "intro": " 根据摩根大通Dubravko Lakos-Bujas领衔的策略师团队给客户的报告，该行将标普500指数2027年底目标位从8200点大幅下调至7700点，为华尔街主要机构中最低的预测。",
+      "url": "https://finance.sina.cn/china/gjcj/2026-12-16/detail-inkefxfc2036625.d.html",
+      "time": "1797354489"
     },
     {
-      "title": "智谱午前涨超5% 公司深耕GLM基座模型与MaaS平台未来发展值得期待",
-      "intro": "智谱（02513）盘中涨超7%，截至发稿，股价上涨5.39%，现报477.40港元，成交额34.36亿港元。 11月23日，公司发布GLM-5.4，为首个采用Loop Transformer架构的旗舰",
-      "url": "https://finance.sina.cn/hkstock/sckxjfx/2026-12-15/detail-inkeermp2646026.d.html",
-      "time": "1797306286"
+      "title": "防御性板块医疗保健板块有望录得连续第七个交易日收跌",
+      "intro": " 周二医疗保健板块跑输大盘，医疗保健板块 ETF（XLV）或将迎来连续第七个交易日下跌，这是自 2024 年 12 月该指数连续八个交易日下挫之后的首次出现此种行情。",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-16/detail-inkefxfe7261557.d.html",
+      "time": "1797353792"
     },
     {
-      "title": "伦敦期铜触及一年低点 AI支出疑虑和美联储加息预期带来压力",
-      "intro": "铜价周二续跌，触及一年低点，围绕人工智能支出和美联储紧缩政策的担忧令工业金属承压。 伦敦期铜一度下跌1.3%，至每吨11，501美元。",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-15/detail-inkeermr4454545.d.html",
-      "time": "1797306276"
+      "title": "美国汽油价格跌至3月初以来最低，但12月中旬名义价格仍处于高位",
+      "intro": "核心要点受近几周原油大幅抛售影响，美国汽油价格创下 3 月 6 日以来新低；柴油价格跌至 7 月 23 日以来最低。美国汽车协会（AAA）数据显示，即便不剔除通胀因素...",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-16/detail-inkefxfe7261013.d.html",
+      "time": "1797353705"
     },
     {
-      "title": "2035年迎70倍增长！人形机器人持续走强 融资客抢筹17股过亿",
-      "intro": "来源：东方财富研究中心 人形机器人板块12月15日早盘表现强势，板块中华昌达、华新精科、万向钱潮、兆威机电、浙江荣泰、巨轮智能涨停。鼎智科技、捷众科技涨超10%。",
-      "url": "https://finance.sina.cn/2026-12-15/detail-inkeermt2174322.d.html",
-      "time": "1797306240"
+      "title": "空客大举扩建北卡罗来纳州工厂，提升美国境内机身部件产能",
+      "intro": "核心要点空客宣布将在北卡罗来纳州扩大 A350 宽体客机机身段的生产规模。该机型总装工作依旧在法国图卢兹完成。本次扩建项目建筑面积 36.5 万平方英尺...",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-16/detail-inkefxfk1431306.d.html",
+      "time": "1797353564"
     }
   ]
 }
