@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:00:16.793Z",
+  "updated": "2026-12-16T18:35:00.215Z",
   "indices": [
     {
       "code": "sh000001",
@@ -12,7 +12,7 @@
       "low": 3606.4719,
       "volume": 413067795,
       "amount": 662028251960,
-      "time": "2026-12-16 15:35:57"
+      "time": "2026-12-16 15:43:57"
     },
     {
       "code": "sz399001",
@@ -51,7 +51,7 @@
       "low": 1322.7968,
       "volume": 11202453,
       "amount": 96957206128,
-      "time": "2026-12-16 15:35:39"
+      "time": "2026-12-16 15:43:39"
     }
   ],
   "sectors": [],
@@ -299,5 +299,96 @@
       "turnover": 562989970
     }
   ],
-  "news": []
+  "news": [
+    {
+      "title": "欧洲股市延续跌势 欧元区经济活动意外放缓",
+      "intro": "欧洲股市连续第五个交易日下跌，此前公布的综合采购经理指数（PMI）显示欧元区经济活动意外放缓。 斯托克欧洲600指数下跌0.9%，汽车股跌幅最大。",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-17/detail-inkekhnn0946238.d.html",
+      "time": "1797441215"
+    },
+    {
+      "title": "环球影业将在奥兰多Epic Universe园区引入Sphere场馆",
+      "intro": "核心要点环球目的地与体验（Universal Destinations &amp; Experiences）和 Sphere 娱乐宣布，计划在奥兰多开发一座新场馆。此前，Sphere 已于 2023 ",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-17/detail-inkekhmz1696058.d.html",
+      "time": "1797440562"
+    },
+    {
+      "title": "OpenAI最早或于明年2月公开IPO文件 春季可能上市",
+      "intro": "OpenAI部分高管已讨论最早明年2月下旬公开首次公开募股（IPO）文件，为可能的春季上市铺路。 相关计划仍存在变数，OpenAI正在研究不同的上市方案和时间安排。",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-17/detail-inkekhmz1694208.d.html",
+      "time": "1797440332"
+    },
+    {
+      "title": "考克斯预测2027年销量缓慢增长，通用、福特美国市场份额下滑",
+      "intro": "核心要点考克斯汽车（Cox Automotive）预测，2027 年美国新车销量将达到 1620 万辆，略高于 2026 年预估的 1608 万辆。2026 年，现代汽车（含起亚）和本田预计各自提升 ",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-17/detail-inkekhnh1094729.d.html",
+      "time": "1797440169"
+    },
+    {
+      "title": "欧洲债市：德国和英国10年期国债持稳 收益率曲线进一步趋陡",
+      "intro": "德国国债涨跌互现，收益率曲线趋陡，天然气价格大跌及美国12月PMI数据弱于预期推动短债上涨，而科技股走强背景下，长债下跌。法国国债下跌，结束连续四天的涨势...",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-17/detail-inkekhnn0937721.d.html",
+      "time": "1797440146"
+    },
+    {
+      "title": "谷歌发布最强网络安全AI模型，竞品实验室权衡黑客风险",
+      "intro": "核心要点谷歌全新 Gemini Titanium 模型用于发现软件漏洞、测试漏洞是否可被利用，并编写修复补丁。谷歌史上最大收购标的 Wiz 使用 Titanium...",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-17/detail-inkekhnn0937179.d.html",
+      "time": "1797440026"
+    },
+    {
+      "title": "穆迪下调评级且周二股价暴跌后，布雷特・伊坎退出伊坎企业",
+      "intro": "卡尔・伊坎之子布雷特・伊坎于周二辞去 伊坎企业（IEP）、其子公司伊坎资本有限合伙（Icahn Capital LP），以及投资基金伊坎伙伴有限合伙（Icahn Partners...",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-17/detail-inkekhnn0936227.d.html",
+      "time": "1797439893"
+    },
+    {
+      "title": "想方便地投诉企业，有哪些途径更省事？六种渠道按场景挑",
+      "intro": "“想投诉又不知道从哪下手”，是最常见的维权困惑。企业官网的分支菜单绕来绕去，400电话打进去要先听三分钟语音，好不容易加上客服，对方一句“已记录”之后就没了下文。",
+      "url": "https://finance.sina.cn/consume/shxf/2026-12-17/detail-inkeimhm1865369.d.html",
+      "time": "1797439670"
+    },
+    {
+      "title": "摩根大通将Palantir列为2027年首选安全软件标的",
+      "intro": "摩根大通认为，安全软件行业将在 2027 年迎来大年，而 Palantir（PLTR） 位列该行推荐名单首位。 摩根大通给予该股 “超配” 评级，目标价为 262 美元。",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-17/detail-inkekhnn0934836.d.html",
+      "time": "1797439644"
+    },
+    {
+      "title": "BTIG认为黄金、白银仍有反弹空间",
+      "intro": "周二黄金上涨。在地缘政治不确定性持续的背景下，避险需求仍在；白银也在历史高位附近震荡。 BTIG 技术策略师乔纳森・克林斯基在周二的研报中写道...",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-17/detail-inkekhnh1091188.d.html",
+      "time": "1797439546"
+    },
+    {
+      "title": "Anthropic联手Arm开发软件标准 助力AI智能体远程操控实体设备",
+      "intro": "Anthropic正与Arm Holdings Plc合作开发一项软件标准，让Claude等人工智能工具能够更好地与机器人、科研、制造业及其他领域的硬件设备协同工作...",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-17/detail-inkekaec1819235.d.html",
+      "time": "1797439318"
+    },
+    {
+      "title": "Anthropic寻求融资170亿美元采购英伟达芯片 高盛和黑石正参与磋商",
+      "intro": " Anthropic正与贷款机构洽谈筹集约170亿美元资金，用于购买英伟达芯片。这将是英伟达今年早些时候宣布的5000亿美元合作计划下的首笔此类交易。",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-17/detail-inkekaee6851975.d.html",
+      "time": "1797439112"
+    },
+    {
+      "title": "国际WELL建筑研究院宣布重大科技合作，打造更健康的建筑",
+      "intro": "核心要点国际 WELL 建筑研究院（IWBI）宣布与 50 家科技及检测企业建立全新合作关系。IWBI 以 WELL 标准闻名，该标准对空气质量、水质等多项健康指标设定了等级要求。",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-17/detail-inkekaeq1057722.d.html",
+      "time": "1797438172"
+    },
+    {
+      "title": "建筑商警告楼市陷入停滞或将拖累2027年经济，房企信心跌至15年低点",
+      "intro": "核心要点12 月住宅建筑商信心不及分析师预期，跌至 15 年新低。当前房屋销售状况指标走弱，购房看房人流量、未来销售预期维持不变。",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-17/detail-inkekaek1209717.d.html",
+      "time": "1797437731"
+    },
+    {
+      "title": "三星加码德州投资至1330亿美元，再新建三座晶圆厂",
+      "intro": "核心要点三星宣布，德州总投资额由 370 亿美元上调至 1330 亿美元，新增三座芯片晶圆厂。加上泰勒市已经在建的两座先进制程工厂，新厂代表三星在美国芯片制造布局的重大扩...",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-17/detail-inkekaee6834543.d.html",
+      "time": "1797436848"
+    }
+  ]
 }
