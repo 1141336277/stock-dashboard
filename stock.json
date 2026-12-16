@@ -1,57 +1,57 @@
 {
-  "updated": "2026-12-16T03:22:29.532Z",
+  "updated": "2026-12-16T12:00:16.793Z",
   "indices": [
     {
       "code": "sh000001",
       "name": "じ",
-      "price": 3637.3238,
-      "change": 0.2690372710967554,
-      "changeAmount": 9.759500000000116,
+      "price": 3622.139,
+      "change": -0.14955765222410747,
+      "changeAmount": -5.425299999999879,
       "open": 3608.4338,
-      "high": 3638.2554,
+      "high": 3638.814,
       "low": 3606.4719,
-      "volume": 257909516,
-      "amount": 405085921278,
-      "time": "2026-12-16 11:22:20"
+      "volume": 413067795,
+      "amount": 662028251960,
+      "time": "2026-12-16 15:35:57"
     },
     {
       "code": "sz399001",
       "name": "",
-      "price": 10901.361,
-      "change": 1.2021406129373327,
-      "changeAmount": 129.4930000000004,
+      "price": 10806.192,
+      "change": 0.3186448255771302,
+      "changeAmount": 34.323999999998705,
       "open": 10694.154,
-      "high": 10901.361,
+      "high": 10909.475,
       "low": 10680.823,
-      "volume": 31259976387,
-      "amount": 460215480893.588,
-      "time": "2026-12-16 11:22:21"
+      "volume": 48988628133,
+      "amount": 739711415474.264,
+      "time": "2026-12-16 15:00:03"
     },
     {
       "code": "sz399006",
       "name": "谍",
-      "price": 2388.423,
-      "change": 2.544437713354892,
-      "changeAmount": 59.26399999999967,
+      "price": 2359.213,
+      "change": 1.2903369842934762,
+      "changeAmount": 30.054000000000087,
       "open": 2309.027,
-      "high": 2388.423,
+      "high": 2391.049,
       "low": 2302.884,
-      "volume": 8576383342,
-      "amount": 208554589985.61,
-      "time": "2026-12-16 11:22:21"
+      "volume": 13795143969,
+      "amount": 343384918614.55,
+      "time": "2026-12-16 15:00:03"
     },
     {
       "code": "sh000688",
       "name": "�50",
-      "price": 1370.6772,
-      "change": 1.999785683031156,
-      "changeAmount": 26.873199999999997,
+      "price": 1343.7901,
+      "change": -0.0010343770371385105,
+      "changeAmount": -0.013900000000148793,
       "open": 1331.1081,
-      "high": 1370.6772,
+      "high": 1373.2293,
       "low": 1322.7968,
-      "volume": 6438279,
-      "amount": 56413970260,
-      "time": "2026-12-16 11:22:21"
+      "volume": 11202453,
+      "amount": 96957206128,
+      "time": "2026-12-16 15:35:39"
     }
   ],
   "sectors": [],
@@ -65,20 +65,8 @@
       "open": 0.43,
       "high": 0.55,
       "low": 0.43,
-      "volume": 22596590,
-      "turnover": 11752726
-    },
-    {
-      "code": "bj920701",
-      "name": "豪声电子",
-      "price": 10.11,
-      "change": 20.644,
-      "changeAmount": 1.73,
-      "open": 8.45,
-      "high": 10.82,
-      "low": 8.39,
-      "volume": 4387044,
-      "turnover": 42043710
+      "volume": 23194229,
+      "turnover": 12081427
     },
     {
       "code": "sz300152",
@@ -89,20 +77,32 @@
       "open": 0.75,
       "high": 0.94,
       "low": 0.75,
-      "volume": 77733510,
-      "turnover": 69483309
+      "volume": 79638310,
+      "turnover": 71273821
     },
     {
-      "code": "sz301629",
-      "name": "矽电股份",
-      "price": 221.02,
-      "change": 20.002,
-      "changeAmount": 36.84,
-      "open": 181.82,
-      "high": 221.02,
-      "low": 181.81,
-      "volume": 2914835,
-      "turnover": 592280481
+      "code": "sz300508",
+      "name": "维宏股份",
+      "price": 54.96,
+      "change": 20,
+      "changeAmount": 9.16,
+      "open": 47,
+      "high": 54.96,
+      "low": 47,
+      "volume": 20356227,
+      "turnover": 1069820785
+    },
+    {
+      "code": "sz301391",
+      "name": "卡莱特",
+      "price": 72.86,
+      "change": 19.993,
+      "changeAmount": 12.14,
+      "open": 62.95,
+      "high": 72.86,
+      "low": 60.89,
+      "volume": 17771658,
+      "turnover": 1175714485
     },
     {
       "code": "sz300608",
@@ -113,68 +113,68 @@
       "open": 9.65,
       "high": 10.75,
       "low": 9.5,
-      "volume": 44420642,
-      "turnover": 454214248
+      "volume": 46314586,
+      "turnover": 474574146
+    },
+    {
+      "code": "bj920701",
+      "name": "豪声电子",
+      "price": 9.76,
+      "change": 16.468,
+      "changeAmount": 1.38,
+      "open": 8.45,
+      "high": 10.82,
+      "low": 8.39,
+      "volume": 6101054,
+      "turnover": 59013558
+    },
+    {
+      "code": "sz301133",
+      "name": "金钟股份",
+      "price": 24.97,
+      "change": 14.541,
+      "changeAmount": 3.17,
+      "open": 22.1,
+      "high": 25.47,
+      "low": 21.36,
+      "volume": 7297608,
+      "turnover": 173619195
+    },
+    {
+      "code": "bj920593",
+      "name": "鼎智科技",
+      "price": 18.6,
+      "change": 12.933,
+      "changeAmount": 2.13,
+      "open": 16.21,
+      "high": 18.99,
+      "low": 15.98,
+      "volume": 17936756,
+      "turnover": 315639527
+    },
+    {
+      "code": "bj920092",
+      "name": "汉鑫科技",
+      "price": 39.7,
+      "change": 12.784,
+      "changeAmount": 4.5,
+      "open": 35.33,
+      "high": 39.79,
+      "low": 35.33,
+      "volume": 7745281,
+      "turnover": 291512218
     },
     {
       "code": "sh688360",
       "name": "德马科技",
-      "price": 20.45,
-      "change": 17.664,
-      "changeAmount": 3.07,
+      "price": 19.49,
+      "change": 12.14,
+      "changeAmount": 2.11,
       "open": 17.38,
       "high": 20.86,
       "low": 17.38,
-      "volume": 19319669,
-      "turnover": 370478418
-    },
-    {
-      "code": "sz300508",
-      "name": "维宏股份",
-      "price": 53.59,
-      "change": 17.009,
-      "changeAmount": 7.79,
-      "open": 47,
-      "high": 54.96,
-      "low": 47,
-      "volume": 15775463,
-      "turnover": 820378639
-    },
-    {
-      "code": "sh688498",
-      "name": "源杰科技",
-      "price": 838.87,
-      "change": 15.101,
-      "changeAmount": 110.06,
-      "open": 743,
-      "high": 840,
-      "low": 717.07,
-      "volume": 6987350,
-      "turnover": 5316239901
-    },
-    {
-      "code": "sz301391",
-      "name": "卡莱特",
-      "price": 69.45,
-      "change": 14.377,
-      "changeAmount": 8.73,
-      "open": 62.95,
-      "high": 69.6,
-      "low": 60.89,
-      "volume": 11626961,
-      "turnover": 741579491
-    },
-    {
-      "code": "sh688685",
-      "name": "迈信林",
-      "price": 27.68,
-      "change": 13.722,
-      "changeAmount": 3.34,
-      "open": 24.6,
-      "high": 27.68,
-      "low": 24.28,
-      "volume": 5588486,
-      "turnover": 147307627
+      "volume": 24056191,
+      "turnover": 464263299
     }
   ],
   "losers": [
@@ -187,32 +187,56 @@
       "open": 9.14,
       "high": 9.14,
       "low": 9.14,
-      "volume": 34309,
-      "turnover": 313584
-    },
-    {
-      "code": "sz300949",
-      "name": "奥雅股份",
-      "price": 49,
-      "change": -16.354,
-      "changeAmount": -9.58,
-      "open": 56.8,
-      "high": 57.75,
-      "low": 46.86,
-      "volume": 9219725,
-      "turnover": 466739457
+      "volume": 43081,
+      "turnover": 393760
     },
     {
       "code": "sz300027",
       "name": "ST华谊",
-      "price": 0.9,
-      "change": -11.765,
-      "changeAmount": -0.12,
+      "price": 0.85,
+      "change": -16.667,
+      "changeAmount": -0.17,
       "open": 0.98,
       "high": 0.99,
-      "low": 0.86,
-      "volume": 116866670,
-      "turnover": 108450343
+      "low": 0.82,
+      "volume": 267939884,
+      "turnover": 236869608
+    },
+    {
+      "code": "sz300949",
+      "name": "奥雅股份",
+      "price": 48.9,
+      "change": -16.524,
+      "changeAmount": -9.68,
+      "open": 56.8,
+      "high": 57.75,
+      "low": 46.86,
+      "volume": 12048775,
+      "turnover": 602785231
+    },
+    {
+      "code": "sh688793",
+      "name": "倍轻松",
+      "price": 11.48,
+      "change": -10.592,
+      "changeAmount": -1.36,
+      "open": 11.72,
+      "high": 12.21,
+      "low": 11.3,
+      "volume": 4193177,
+      "turnover": 48769336
+    },
+    {
+      "code": "sz300559",
+      "name": "佳发教育",
+      "price": 10.35,
+      "change": -10.312,
+      "changeAmount": -1.19,
+      "open": 11.31,
+      "high": 11.32,
+      "low": 9.23,
+      "volume": 21716103,
+      "turnover": 221913689
     },
     {
       "code": "sz002547",
@@ -223,8 +247,8 @@
       "open": 1.15,
       "high": 1.15,
       "low": 1.15,
-      "volume": 11442800,
-      "turnover": 13159220
+      "volume": 14654600,
+      "turnover": 16852790
     },
     {
       "code": "sz002514",
@@ -235,20 +259,20 @@
       "open": 1.51,
       "high": 1.51,
       "low": 1.51,
-      "volume": 4469300,
-      "turnover": 6748643
+      "volume": 6001500,
+      "turnover": 9062265
     },
     {
-      "code": "sh603778",
-      "name": "ST国晟",
-      "price": 2.67,
-      "change": -10.101,
-      "changeAmount": -0.3,
-      "open": 2.72,
-      "high": 2.83,
-      "low": 2.67,
-      "volume": 113314274,
-      "turnover": 306761165
+      "code": "sz002501",
+      "name": "*ST利源",
+      "price": 0.8,
+      "change": -10.112,
+      "changeAmount": -0.09,
+      "open": 0.89,
+      "high": 0.9,
+      "low": 0.8,
+      "volume": 83180350,
+      "turnover": 70157078
     },
     {
       "code": "sh603843",
@@ -259,44 +283,20 @@
       "open": 2.99,
       "high": 3,
       "low": 2.86,
-      "volume": 11842700,
-      "turnover": 34289311
+      "volume": 12596600,
+      "turnover": 36445465
     },
     {
-      "code": "sz002685",
-      "name": "华东重机",
-      "price": 8.33,
-      "change": -10.043,
-      "changeAmount": -0.93,
-      "open": 8.33,
-      "high": 8.33,
-      "low": 8.33,
-      "volume": 14769800,
-      "turnover": 123032434
-    },
-    {
-      "code": "sz000721",
-      "name": "西安饮食",
-      "price": 8.97,
-      "change": -10.03,
-      "changeAmount": -1,
-      "open": 9.9,
-      "high": 9.93,
-      "low": 8.97,
-      "volume": 46166236,
-      "turnover": 432474346
-    },
-    {
-      "code": "sh603137",
-      "name": "恒尚节能",
-      "price": 13.73,
-      "change": -10.026,
-      "changeAmount": -1.53,
-      "open": 14.24,
-      "high": 14.48,
-      "low": 13.73,
-      "volume": 6102100,
-      "turnover": 84362510
+      "code": "sz000890",
+      "name": "法尔胜",
+      "price": 5.82,
+      "change": -10.046,
+      "changeAmount": -0.65,
+      "open": 6.39,
+      "high": 6.39,
+      "low": 5.82,
+      "volume": 94108693,
+      "turnover": 562989970
     }
   ],
   "news": []
