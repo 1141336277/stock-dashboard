@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T16:30:04.356Z",
+  "updated": "2026-12-21T17:27:05.608Z",
   "indices": [
     {
       "code": "sh000001",
@@ -299,96 +299,5 @@
       "turnover": 55264902
     }
   ],
-  "news": [
-    {
-      "title": "杜邦将以16.3亿美元从Kohlberg收购医疗包装企业Nelipak",
-      "intro": "交易预计于 2027 年下半年完成 简要摘要 杜邦同意以约 16.3 亿美元的全现金交易，从投资公司 Kohlberg 手中收购医疗包装企业 Nelipak。",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-22/detail-inkexmwn2898007.d.html",
-      "time": "1797870383"
-    },
-    {
-      "title": "花旗将比尔・阿克曼旗下潘兴广场评级上调两级",
-      "intro": " 比尔・阿克曼旗下另类投资公司 Pershing Square（潘兴广场） 股价周一上涨。此前，花旗将其评级从 “卖出” 直接上调至 “买入”，但仍维持高风险评级。",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-22/detail-inkexmwf7496420.d.html",
-      "time": "1797869394"
-    },
-    {
-      "title": "Anthropic限制先进AI模型用于外部研究 被指借安全之名削弱竞争",
-      "intro": " Anthropic PBC限制外部研究人员使用其最先进人工智能模型的举措招致猛烈批评，这家Claude开发商被指以安全顾虑为借口削弱竞争。",
-      "url": "https://finance.sina.cn/china/gjcj/2026-12-22/detail-inkexmwk8518385.d.html",
-      "time": "1797869386"
-    },
-    {
-      "title": "美股网络安全ETF创下历史新高",
-      "intro": "网络安全基金周一延续近期涨势，创下历史新高。CIBR 盘中创下自 2015 年 7 月成立以来的历史新高。HACK 和 BUG 同样刷新历史高点。",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-22/detail-inkexmwf7494644.d.html",
-      "time": "1797869228"
-    },
-    {
-      "title": "大和料Anthropic 2027财年收入按年急增157% 首予“买入”评级及目标价160美元",
-      "intro": "大和发研究报告表示，首次覆盖前沿AI模型开发商Anthropic（ANT.US），给予“买入”评级及目标价160美元。 大和指出，Anthropic在企业级AI市场居于领先地位...",
-      "url": "https://finance.sina.cn/hkstock/gggd/2026-12-22/detail-inkexmwf7493036.d.html",
-      "time": "1797869022"
-    },
-    {
-      "title": "Anthropic股价终结六日连涨 恐创上市以来最大单日跌幅",
-      "intro": "Anthropic周一股价大幅下跌，在成为纳斯达克100指数成份股后的首个交易日走低。此前该股已连续六个交易日上涨。 Anthropic股价盘中一度下跌11%，至138.35美元...",
-      "url": "https://finance.sina.cn/china/gjcj/2026-12-21/detail-inkexmwk8502188.d.html",
-      "time": "1797867548"
-    },
-    {
-      "title": "资本一号（Capital One）拟以约9.93亿美元收购Cars.com",
-      "intro": "核心要点Capital One 周一宣布将收购 Cars.com。交易预计于 2027 年第一季度完成交割。此次收购将扩充 Capital One Auto 的业务矩阵，在现有 Auto Naviga",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-21/detail-inkexmwk8495503.d.html",
-      "time": "1797866576"
-    },
-    {
-      "title": "精准抄底3月低点、获利3亿美元的交易员，再度押注标普500看涨",
-      "intro": "核心要点过去一个月，有人累计建仓价值 3300 万美元的标普 500 深度虚值看涨期权价差。该买入模式与一名交易员相似。此人在 3 月使用同样的看涨策略...",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-21/detail-inkexmwf7473744.d.html",
-      "time": "1797866159"
-    },
-    {
-      "title": "亚马逊、Vistra、X-energy合作开发小型模块化反应堆 新增960兆瓦发电",
-      "intro": "Vistra、亚马逊以及X-energy今日宣布达成商业协议，启动可行性评估，计划在宾夕法尼亚州希平波特的Vistra比弗谷核电站新建先进核能项目。",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-21/detail-inkexfqi7595362.d.html",
-      "time": "1797865237"
-    },
-    {
-      "title": "超4700只个股上涨，A股迎情绪修复，跨年行情怎么看？",
-      "intro": "来源：国际金融报 12月21日，A股迎来普涨行情，不过市场量能仍未突破1.37万亿元。当日超4700只个股收涨，计算机软件、航空航天、AI视频等板块涨幅居前，红利...",
-      "url": "https://finance.sina.cn/2026-12-21/detail-inkexfqi7594864.d.html",
-      "time": "1797864914"
-    },
-    {
-      "title": "Imperial拒绝Altria和日本烟草上调后的每股38.50英镑现金收购要约",
-      "intro": " 根据一份声明，Imperial Brands董事会一致拒绝了Altria和日本烟草提出的每股38.50英镑的最新现金收购要约，理由是该报价“仍严重低估”公司价值。",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-21/detail-inkexfqn8609456.d.html",
-      "time": "1797864866"
-    },
-    {
-      "title": "600亿PCB龙头，拟大手笔扩产",
-      "intro": "12月21日晚间，PCB（印制电路板）行业龙头企业景旺电子发布公告称，公司董事会审议通过向不特定对象发行A股可转换公司债券相关议案，拟发行可转债募集资金总额不超过45...",
-      "url": "https://finance.sina.cn/china/gncj/2026-12-21/detail-inkexfqn8609796.d.html",
-      "time": "1797864665"
-    },
-    {
-      "title": "亚马逊与Instinct达成AI购物合作，解除对外部智能体的禁令",
-      "intro": "核心要点亚马逊与 AI 初创公司 Instinct 达成协议，将在其文本智能体和应用中展示 Alexa 购物推荐。这标志着亚马逊的重大转变；此前...",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-21/detail-inkexfqn8601051.d.html",
-      "time": "1797864199"
-    },
-    {
-      "title": "特朗普：伊朗现在处境十分被动 我们终将取胜",
-      "intro": "特朗普发文称，“伊朗现在处境十分被动，急于投降或者达成协议。” 他表示，“民主党居然否决了国防法案，等于给他们发了一张 ‘希望证书’。",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-21/detail-inkexfqq2975877.d.html",
-      "time": "1797864115"
-    },
-    {
-      "title": "OpenAI 推出“Voyager”计划，为特定企业提供先进模型与能力",
-      "intro": "OpenAI周一宣布推出一项新计划，旨在让部分企业和研究人员能够使用尚未广泛开放的先进人工智能能力。 该公司表示，这项名为“Voyager”的计划旨在帮助各类机构解决“长期存在...",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-21/detail-inkexfqq2975463.d.html",
-      "time": "1797864080"
-    }
-  ]
+  "news": []
 }
