@@ -1,57 +1,57 @@
 {
-  "updated": "2026-12-24T06:57:28.323Z",
+  "updated": "2026-12-24T14:39:35.362Z",
   "indices": [
     {
       "code": "sh000001",
       "name": "じ",
-      "price": 3582.4087,
-      "change": 0.10568020113189648,
-      "changeAmount": 3.7818999999999505,
+      "price": 3583.7241,
+      "change": 0.1424373170177987,
+      "changeAmount": 5.097299999999905,
       "open": 3578.3488,
       "high": 3586.2716,
       "low": 3568.0854,
-      "volume": 375453495,
-      "amount": 533201171284,
-      "time": "2026-12-24 14:57:09"
+      "volume": 380765575,
+      "amount": 540369178835,
+      "time": "2026-12-24 15:35:57"
     },
     {
       "code": "sz399001",
       "name": "",
-      "price": 10481.813,
-      "change": 0.4266243568131008,
-      "changeAmount": 44.52800000000025,
+      "price": 10478.057,
+      "change": 0.39063798679446665,
+      "changeAmount": 40.772000000000844,
       "open": 10480.316,
       "high": 10556.885,
       "low": 10439.16,
-      "volume": 46938786004,
-      "amount": 650143447292.463,
-      "time": "2026-12-24 14:57:03"
+      "volume": 47544457294,
+      "amount": 657901134930.566,
+      "time": "2026-12-24 15:00:03"
     },
     {
       "code": "sz399006",
       "name": "谍",
-      "price": 2238.603,
-      "change": 0.5063021757928585,
-      "changeAmount": 11.277000000000044,
+      "price": 2238.043,
+      "change": 0.48115992001171354,
+      "changeAmount": 10.717000000000098,
       "open": 2238.53,
       "high": 2259.641,
       "low": 2224.057,
-      "volume": 13203250501,
-      "amount": 294058494568.46,
-      "time": "2026-12-24 14:57:03"
+      "volume": 13376537289,
+      "amount": 297556626078.81,
+      "time": "2026-12-24 15:00:03"
     },
     {
       "code": "sh000688",
       "name": "�50",
-      "price": 1260.8462,
-      "change": 1.1742133969072694,
-      "changeAmount": 14.633199999999988,
+      "price": 1263.059,
+      "change": 1.351775338565719,
+      "changeAmount": 16.846000000000004,
       "open": 1249.3954,
       "high": 1266.4792,
       "low": 1233.8483,
-      "volume": 9174741,
-      "amount": 72169912502,
-      "time": "2026-12-24 14:57:12"
+      "volume": 9299192,
+      "amount": 73070259098,
+      "time": "2026-12-24 15:35:39"
     }
   ],
   "sectors": [],
@@ -59,14 +59,14 @@
     {
       "code": "bj920906",
       "name": "舜宇精工",
-      "price": 17.3,
-      "change": 27.581,
-      "changeAmount": 3.74,
+      "price": 17.4,
+      "change": 28.319,
+      "changeAmount": 3.84,
       "open": 13.65,
       "high": 17.62,
       "low": 13.49,
-      "volume": 9177242,
-      "turnover": 153206611
+      "volume": 9199057,
+      "turnover": 153586192
     },
     {
       "code": "sh688265",
@@ -77,8 +77,8 @@
       "open": 39.82,
       "high": 47.56,
       "low": 39.64,
-      "volume": 4937282,
-      "turnover": 220878084
+      "volume": 4945976,
+      "turnover": 221291570
     },
     {
       "code": "sz301160",
@@ -89,8 +89,8 @@
       "open": 30.6,
       "high": 36.42,
       "low": 30.1,
-      "volume": 16420652,
-      "turnover": 573007388
+      "volume": 16429677,
+      "turnover": 573336078
     },
     {
       "code": "sz301261",
@@ -101,8 +101,8 @@
       "open": 74.6,
       "high": 88.2,
       "low": 74.17,
-      "volume": 8757838,
-      "turnover": 739934332
+      "volume": 8777538,
+      "turnover": 741671872
     },
     {
       "code": "sz301550",
@@ -113,8 +113,8 @@
       "open": 117.35,
       "high": 138.92,
       "low": 117,
-      "volume": 18693913,
-      "turnover": 2503149491
+      "volume": 18709613,
+      "turnover": 2505330535
     },
     {
       "code": "sz301119",
@@ -125,70 +125,70 @@
       "open": 26.86,
       "high": 32.36,
       "low": 26.86,
-      "volume": 11575093,
-      "turnover": 358493167
+      "volume": 11603693,
+      "turnover": 359418663
     },
     {
       "code": "sz300488",
       "name": "恒锋工具",
-      "price": 48.2,
-      "change": 19.13,
-      "changeAmount": 7.74,
+      "price": 48.21,
+      "change": 19.155,
+      "changeAmount": 7.75,
       "open": 40.92,
       "high": 48.55,
       "low": 40.8,
-      "volume": 24987926,
-      "turnover": 1141209779
-    },
-    {
-      "code": "sh688343",
-      "name": "云天励飞",
-      "price": 56.51,
-      "change": 17.827,
-      "changeAmount": 8.55,
-      "open": 48.31,
-      "high": 57.55,
-      "low": 47.59,
-      "volume": 30140508,
-      "turnover": 1651272182
+      "volume": 25151326,
+      "turnover": 1149087293
     },
     {
       "code": "sz300953",
       "name": "震裕科技",
-      "price": 120.12,
-      "change": 17.753,
-      "changeAmount": 18.11,
+      "price": 120.25,
+      "change": 17.881,
+      "changeAmount": 18.24,
       "open": 104.06,
       "high": 122.2,
       "low": 103.54,
-      "volume": 23130369,
-      "turnover": 2672094077
+      "volume": 23342764,
+      "turnover": 2697634576
+    },
+    {
+      "code": "sh688343",
+      "name": "云天励飞",
+      "price": 56.49,
+      "change": 17.786,
+      "changeAmount": 8.53,
+      "open": 48.31,
+      "high": 57.55,
+      "low": 47.59,
+      "volume": 30268873,
+      "turnover": 1658523521
     },
     {
       "code": "sh688433",
       "name": "华曙高科",
-      "price": 65.78,
-      "change": 17.611,
-      "changeAmount": 9.85,
+      "price": 65.82,
+      "change": 17.683,
+      "changeAmount": 9.89,
       "open": 56.32,
       "high": 67.12,
       "low": 56,
-      "volume": 13405052,
-      "turnover": 851626584
+      "volume": 13456341,
+      "turnover": 855002426
     }
   ],
   "losers": [
     {
       "code": "sz301639",
       "name": "C优邦",
-      "price": 63.9,
-      "change": -22.845,
-      "changeAmount": -18.92,
+      "price": 64,
+      "change": -22.724,
+      "changeAmount": -18.82,
       "open": 76.5,
       "high": 78.46,
       "low": 63.74,
-      "volume": 13847383,
-      "turnover": 976211358
+      "volume": 14041476,
+      "turnover": 988633310
     },
     {
       "code": "sz300056",
@@ -199,44 +199,32 @@
       "open": 11.61,
       "high": 11.61,
       "low": 9.38,
-      "volume": 83517004,
-      "turnover": 832153365
+      "volume": 83655404,
+      "turnover": 833451557
     },
     {
       "code": "sh688130",
       "name": "*ST晶华",
-      "price": 2.77,
-      "change": -19.006,
-      "changeAmount": -0.65,
+      "price": 2.79,
+      "change": -18.421,
+      "changeAmount": -0.63,
       "open": 3.11,
       "high": 3.26,
       "low": 2.75,
-      "volume": 12858807,
-      "turnover": 37541954
-    },
-    {
-      "code": "sh688066",
-      "name": "*ST航图",
-      "price": 0.67,
-      "change": -16.25,
-      "changeAmount": -0.13,
-      "open": 0.75,
-      "high": 0.77,
-      "low": 0.65,
-      "volume": 34866994,
-      "turnover": 24131295
+      "volume": 13198917,
+      "turnover": 38490861
     },
     {
       "code": "bj920575",
       "name": "*ST康乐",
-      "price": 1.01,
-      "change": -15.126,
-      "changeAmount": -0.18,
+      "price": 1.03,
+      "change": -13.445,
+      "changeAmount": -0.16,
       "open": 1.06,
       "high": 1.1,
       "low": 0.88,
-      "volume": 30024297,
-      "turnover": 29590804
+      "volume": 30671885,
+      "turnover": 30257820
     },
     {
       "code": "sz300044",
@@ -247,8 +235,20 @@
       "open": 0.55,
       "high": 0.57,
       "low": 0.45,
-      "volume": 175595984,
-      "turnover": 86192428
+      "volume": 179378616,
+      "turnover": 88008091
+    },
+    {
+      "code": "sh688066",
+      "name": "*ST航图",
+      "price": 0.7,
+      "change": -12.5,
+      "changeAmount": -0.1,
+      "open": 0.75,
+      "high": 0.77,
+      "low": 0.65,
+      "volume": 35687018,
+      "turnover": 24705312
     },
     {
       "code": "sz000826",
@@ -259,8 +259,8 @@
       "open": 0.26,
       "high": 0.26,
       "low": 0.26,
-      "volume": 6043200,
-      "turnover": 1571232
+      "volume": 6075000,
+      "turnover": 1579500
     },
     {
       "code": "sz002269",
@@ -271,8 +271,8 @@
       "open": 0.61,
       "high": 0.61,
       "low": 0.61,
-      "volume": 7268800,
-      "turnover": 4433968
+      "volume": 7345200,
+      "turnover": 4480572
     },
     {
       "code": "sh600537",
@@ -283,8 +283,8 @@
       "open": 0.35,
       "high": 0.35,
       "low": 0.35,
-      "volume": 1921700,
-      "turnover": 672595
+      "volume": 1923500,
+      "turnover": 673225
     },
     {
       "code": "sz000838",
@@ -295,100 +295,100 @@
       "open": 0.35,
       "high": 0.35,
       "low": 0.35,
-      "volume": 1262200,
-      "turnover": 441770
+      "volume": 1262300,
+      "turnover": 441805
     }
   ],
   "news": [
     {
-      "title": "奥驰亚与日本烟草将收购帝国品牌报价提高至385.8亿美元，称为“最终最优方案”",
-      "intro": "奥驰亚与日本烟草把对英国帝国品牌的收购报价提高到385.8亿美元，称这是最优且最终的方案。 两家公司在做了尽职调查并听取帝国品牌股东的意见后，提出每股40英镑现金。",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-24/detail-inkffnei6958007.d.html",
-      "time": "1798095333"
+      "title": "大客户依赖研究|神州股份IPO：第一大客户收入占比大幅提升 上半年增收不增利",
+      "intro": "截至11月20日，A股IPO在审企业数量为376家（以交易所受理为准，不包括已注册及已终止企业）。 根据wind数据统计，376家企业中，前五大客户收入占比超过70%的企业有101家（2...",
+      "url": "https://finance.sina.cn/2026-12-24/detail-inkfhazu7340532.d.html",
+      "time": "1798122798"
     },
     {
-      "title": "瑞萨电子携手日本初创公司Atom开发人形机器人芯片",
-      "intro": " 瑞萨电子正与日本机器人初创公司Atom Inc．合作开发人形机器人芯片，以把握人工智能（AI）驱动的机器人需求不断增长带来的机遇。",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-24/detail-inkffnei6957513.d.html",
-      "time": "1798095300"
+      "title": "英国中期国债期货突增45亿英镑大额交易 令市场人士费解",
+      "intro": "洲际交易所（ICE）债券期货合约出现一系列异常大额交易，令市场参与者感到困惑。 追踪英国中期债券的期货合约成交量周一飙升至逾45，000手，相当于名义价值45亿英镑...",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-24/detail-inkfhcac7473024.d.html",
+      "time": "1798122748"
     },
     {
-      "title": "亚马逊高管：亚马逊向美国数据中心基础设施投资超2760亿美元",
-      "intro": "亚马逊数据中心业务高管称，亚马逊已在美国数据中心基础设施领域投入超过2760亿美元，仅2025年，亚马逊在四大成熟数据中心区域缴纳的房产税、规费及其他款项合计7...",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-24/detail-inkffnea7354122.d.html",
-      "time": "1798095267"
+      "title": "开盘：三大股指高开，投资者押注缩短交易日内出现 “圣诞老人行情”",
+      "intro": "周四，三大股指齐涨。投资者押注，在季节性股市行情窗口内，年末反弹将延续。 道指涨0.33%，标普500指数涨0.27%，纳指涨0.37%。 圣诞节前夕...",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-24/detail-inkfhazu7341051.d.html",
+      "time": "1798122684"
     },
     {
-      "title": "韩国股市连续第二个交易日收高",
-      "intro": "韩国股市连续第二个交易日收高。韩元兑美元汇率走强。 韩国综合股价指数（KOSPI）开盘后一度上涨超过1%，但随后回吐大部分早盘涨幅，最终收涨22.99点，涨幅0.44%，报5246...",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-24/detail-inkffnea7352568.d.html",
-      "time": "1798095157"
+      "title": "5天3板量子科技牛股，获两大知名游资抢筹",
+      "intro": "21财经雷达·投研宝数据显示，量子科技概念股东信和平（002017.SZ）今天高开5.37%至20.00元。盘中最高价为20.88元，最低价为19.11元。",
+      "url": "https://finance.sina.cn/stock/ggyj/2026-12-24/detail-inkfhcac7471727.d.html",
+      "time": "1798122389"
     },
     {
-      "title": "里昂：上周车市整体订单微跌1% 高端品牌逆势升31%而大众市场偏软",
-      "intro": " 里昂发表研究报告指出，上周内地汽车市场整体订单大致持平，呈现出显著的冷暖分化格局——新车密集上市及促销举措带动高端品牌，而大众市场表现则相对偏软。",
-      "url": "https://finance.sina.cn/hkstock/gggd/2026-12-24/detail-inkffnea7349586.d.html",
-      "time": "1798094931"
+      "title": "今日龙虎榜揭秘：11股机构净买入均超千万元",
+      "intro": "人民财讯12月24日电，今日龙虎榜中，净买入个股为15只，净卖出个股为10只。11股机构净买入金额均超千万元，东方海洋获机构净买入1.46亿元，居首；粤宏远A获机构净买入1...",
+      "url": "https://finance.sina.cn/2026-12-24/detail-inkfhcac7464841.d.html",
+      "time": "1798121940"
     },
     {
-      "title": "跨界半导体告吹，机器人股华之杰回应：很多细节达不成一致，市值管理纯粹靠炒作，感觉也不是长久之计",
-      "intro": " 据21财经雷达，12月24日，机器人板块多股涨停，概念股华之杰却是低开后快速下探，一度跌超9%，截至14：35，跌幅收窄至2%左右，最新市值约45亿元。",
-      "url": "https://finance.sina.cn/stock/ggyj/2026-12-24/detail-inkffnem7537838.d.html",
-      "time": "1798094877"
+      "title": "欧洲央行管委斯图纳拉斯称下次会议大概率暂停加息",
+      "intro": "12月24日，希腊央行行长、欧洲央行管理委员会成员亚尼斯·斯图纳拉斯（Yannis Stournaras）在接受采访时表示，欧洲央行极有可能在明年2月4日的下一次货币政策会议上暂停加息...",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-24/detail-inkfhazz6882587.d.html",
+      "time": "1798121846"
     },
     {
-      "title": "OpenAI将在多伦多设办事处，拟租逾740平方米空间",
-      "intro": "12月23日，知情人士透露，OpenAI正在加拿大多伦多物色超过8000平方英尺（约合743平方米）的租赁办公空间，以扩大在加拿大最大城市的业务布局。",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-24/detail-inkffnea7348312.d.html",
-      "time": "1798094855"
+      "title": "美国联邦航空管理局：受大风影响 飞往拉瓜迪亚机场的航班暂停起飞",
+      "intro": "美国联邦航空管理局（FAA）在通告中表示，受天气状况及大风影响，飞往纽约拉瓜迪亚机场的航班暂时停止起飞。 FAA认为，停飞措施进一步延长的可能性为“中等”。",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-24/detail-inkfhcac7463030.d.html",
+      "time": "1798121801"
     },
     {
-      "title": "OpenAI计划开设专属零售体验空间，展示并销售神秘硬件设备",
-      "intro": "消费者将在2026年无缘一睹OpenAI这款神秘硬件设备的真容，因为该公司的发布计划已经推迟。不过，OpenAI已经开始规划，当这款设备最终上市时...",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-24/detail-inkffncu1169517.d.html",
-      "time": "1798094854"
+      "title": "比特币反弹至48000美元上方 加密货币概念股盘前走高",
+      "intro": "随着比特币价格上涨，加密货币相关公司股价周四盘前走高。 比特币上涨3.4%至48，618.88美元，但较9月高点仍下跌逾40%。 个股表现：Strategy上涨4.4%...",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-24/detail-inkfhazn1149612.d.html",
+      "time": "1798121779"
     },
     {
-      "title": "【十问十答】一文聊透新能源金属投资机会！国内首只新能源金属ETF（562790）12月24日开创上市",
-      "intro": " 说到新能源，你可能会想到电动车、风电、光伏。说到金属，你可能会先想到铜、铝、钢铁。现在把这两个词拼在一起，“新能源金属”，你还认识吗？",
-      "url": "https://finance.sina.cn/fund/etf/2026-12-24/detail-inkfffwm7080977.d.html",
-      "time": "1798094597"
+      "title": "农业银行钦州分行被罚37.3万元：违反账户管理规定等",
+      "intro": "12月24日金融一线消息，中国人民银行钦州市分行行政处罚决定信息公示表显示，中国农业银行股份有限公司钦州分行因违反账户管理规定，违反网络安全管理规定...",
+      "url": "https://finance.sina.cn/2026-12-24/detail-inkfhazn1149279.d.html",
+      "time": "1798121739"
     },
     {
-      "title": "与阿联酋有关联的公司出售特朗普家族加密货币项目股份",
-      "intro": " 据报道，一家与阿联酋高级官员有关联的公司，已出售其持有的World Liberty Financial股份。这是一家由美国总统唐纳德·特朗普共同持有的加密货币公司。",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-24/detail-inkfffvw1295222.d.html",
-      "time": "1798094529"
+      "title": "德银列泛林集团等三股为2027年美股半导体设备首选",
+      "intro": "12月24日，德意志银行发布美股半导体资本设备行业2027年展望报告，将泛林集团（NASDAQ： LRCX）、Entegris（NASDAQ： ENTG）及Onto Innovation（NYSE：.",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-24/detail-inkfhazn1148553.d.html",
+      "time": "1798121673"
     },
     {
-      "title": "寿司郎在上海成立新餐饮公司 注册资本1625万",
-      "intro": "12月24日消息，天眼查App显示，近日，上海寿司郎餐饮有限公司成立，法定代表人为森圭司，注册资本1625万人民币，经营范围包括餐饮服务、食品销售、货物进出口等...",
-      "url": "https://finance.sina.cn/stock/ggyj/2026-12-24/detail-inkfffvw1295179.d.html",
-      "time": "1798094527"
+      "title": "连续涨停后，603221紧急公告！",
+      "intro": "连续涨停后，爱丽家居紧急公告。 12月24日，爱丽家居（603221）再度涨停，这已是该公司近四个交易日以来的第三个涨停板。 24日晚间，爱丽家居公告...",
+      "url": "https://finance.sina.cn/2026-12-24/detail-inkfhazz6883644.d.html",
+      "time": "1798121585"
     },
     {
-      "title": "保定银行三名高管任职资格获批",
-      "intro": "12月24日金融一线消息，国家金融监督管理总局河北监管局连续发布三份行政许可批复。 批复文件显示，冀金复〔2026〕359号文件核准刘鹏保定银行股份有限公司副行长任职资格；...",
-      "url": "https://finance.sina.cn/2026-12-24/detail-inkfffvw1293827.d.html",
-      "time": "1798094214"
+      "title": "002542，冲刺“保壳”！多家上市公司，大动作",
+      "intro": "年末上市公司资产减负，债务豁免、债权转让集中落地。 时值年末，一批上市公司密集宣布获得债务豁免，以期实现资产结构改善。长期以来，年底关联方债务豁免...",
+      "url": "https://finance.sina.cn/2026-12-24/detail-inkfhazn1151327.d.html",
+      "time": "1798121585"
     },
     {
-      "title": "“六张网”20万亿投资启动，央企订单与回款双改善！央企红利ETF华泰柏瑞（561580）配置价值受关注",
-      "intro": "近期，A股市场震荡盘整，板块轮动加快，银行、煤炭、石油石化等红利板块热度延续。在此背景下，市场首只央企红利主题ETF——央企红利ETF华泰柏瑞（561580）交投持续升温。",
-      "url": "https://finance.sina.cn/fund/etf/2026-12-24/detail-inkfffwe7469567.d.html",
-      "time": "1798094194"
+      "title": "12月24日晚间，19家公司提示风险",
+      "intro": "12月24日晚间，19家A股公司发布股票交易异常波动公告或股票交易风险提示公告。 分别是涨幅异动：ST春兴、恒宝股份、爱丽家居、嘉美包装、东信和平、德豪润达、日辰股份...",
+      "url": "https://finance.sina.cn/2026-12-24/detail-inkfhcac7460586.d.html",
+      "time": "1798121519"
     },
     {
-      "title": "SK海力士批准明年向AI与半导体基金出资100亿美元",
-      "intro": "12月24日，韩国芯片制造商SK海力士（KRX： 000660）表示，计划于2027年向一只人工智能（AI）与半导体基金出资13.4万亿韩元（约合100亿美元）...",
-      "url": "https://finance.sina.cn/usstock/mggd/2026-12-24/detail-inkfffwp7655358.d.html",
-      "time": "1798094141"
+      "title": "12天6板，东信和平澄清",
+      "intro": "每经记者|陈俊杰每经编辑|张益铭 12个交易日、6个涨停板、区间涨幅60%—— 东信和平（SZ002017，股价20.88元，总市值 121.19 亿元）成为12月“后量子密码”概念中热度最高的标..",
+      "url": "https://finance.sina.cn/2026-12-24/detail-inkfhazu7324288.d.html",
+      "time": "1798121455"
     },
     {
-      "title": "强小珉获批出任盐池汇发村镇银行行长",
-      "intro": "12月24日金融一线消息，吴忠金融监管分局发布批复，核准强小珉盐池汇发村镇银行行长的任职资格。",
-      "url": "https://finance.sina.cn/2026-12-24/detail-inkfffwm7073630.d.html",
-      "time": "1798094021"
+      "title": "英伟达、SpaceX正式加入“前沿模型论坛”",
+      "intro": "白宫此前曾尝试推动成立AI行业自律组织、制定安全标准，该计划搁置数月之后，特朗普政府转而扶持一家现有非营利机构，协助Anthropic等企业承接这项工作。",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-24/detail-inkfhcac7458417.d.html",
+      "time": "1798121396"
     }
   ]
 }
