@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T07:38:41.279Z",
+  "updated": "2026-12-28T18:23:12.016Z",
   "indices": [
     {
       "code": "sh000001",
@@ -299,5 +299,96 @@
       "turnover": 111429824
     }
   ],
-  "news": []
+  "news": [
+    {
+      "title": "日元跌至7月以来最低 美军空袭古巴刺激美元买盘",
+      "intro": "日元周一跌至7月以来最低水平，美国空袭古巴引发投资者争相买入美元。 在交投清淡的市场中，日元一度下跌0.6%，至162.91兑一美元，不过随后收窄跌幅。",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-29/detail-inkftpzy1475437.d.html",
+      "time": "1798481562"
+    },
+    {
+      "title": "Anthropic股价一路飙升，OpenAI却面临200亿美元难题",
+      "intro": "OpenAI 开始显得像 “昨日的 AI 宠儿”。 尽管周一有所回落，Anthropic 股价仍接近历史高位。该公司在 11 月中旬完成令人瞩目的公开市场首秀后，股价持续走强。",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-29/detail-inkftitv5052911.d.html",
+      "time": "1798477273"
+    },
+    {
+      "title": "2027年，我们将成为“机器人老板”",
+      "intro": "随着智能体技术不断进步，企业为自主助手增加更多能力，2027 年正越来越像我们成为 “机器人老板” 的一年。 据 IDC 预测，2027 年...",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-29/detail-inkftitx0107142.d.html",
+      "time": "1798477163"
+    },
+    {
+      "title": "美国天然气价格创近一年来最大跌幅 天气转暖预期打压需求前景",
+      "intro": "美国天然气期货价格暴跌15%，创2月初以来最大跌幅，此前最新天气预报显示，未来几周气温将明显回升。 通常正值取暖需求高峰期的这一时段出现异常温暖的天气...",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-29/detail-inkftity5952953.d.html",
+      "time": "1798476942"
+    },
+    {
+      "title": "微软CEO纳德拉刚刚对AI投资热潮发出警告",
+      "intro": "微软（MSFT）CEO 萨提亚・纳德拉表示，AI 行业拥有万亿美元级的雄心，但接下来才是真正的难题。 在一篇文章中，纳德拉回顾了文艺复兴时期：米开朗基罗创作《大卫》...",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-29/detail-inkftity5942052.d.html",
+      "time": "1798475333"
+    },
+    {
+      "title": "Moderna股价飙升750%，成为标普500今年表现最佳个股",
+      "intro": "生物科技巨头 Moderna（MRNA）度过了关键一年 —— 无论对投资者还是癌症患者而言都是如此。 Moderna 股价在上半年稳步上涨，随后在 8 月 19 日接近翻三倍。",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-29/detail-inkftity5941107.d.html",
+      "time": "1798475149"
+    },
+    {
+      "title": "马斯克获得了多数公司梦寐以求的英伟达待遇",
+      "intro": "埃隆・马斯克或许为他的 SpaceX 找到了终极 AI 捷径：与英伟达建立一种截然不同的合作关系。 《纽约时报》最新报道称，SpaceX 预计将在 2027 年采购价值约 2500...",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-29/detail-inkftitv5037182.d.html",
+      "time": "1798474901"
+    },
+    {
+      "title": "可口可乐、百事、Monster等停产多款热门饮料",
+      "intro": "每当可口可乐、百事公司或其他饮料企业从产品阵容中下架一款饮品，总会有人失去自己最爱的汽水。 你可能并不喜欢可口可乐 BlāK—— 这款咖啡风味可乐已于 2008 年停产...",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-29/detail-inkftiua1563015.d.html",
+      "time": "1798474508"
+    },
+    {
+      "title": "美国打击古巴后，邮轮与航空股下跌",
+      "intro": "美国航空集团表示，在 FAA 发布空域关闭令后，已取消 24 个往返古巴的航班美联航控股股价在早盘下跌 3%。 简要摘要 美国总统特朗普称美国对古巴发动打击后...",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-29/detail-inkftitx0086356.d.html",
+      "time": "1798474071"
+    },
+    {
+      "title": "特朗普为袭击古巴辩护 称其武器计划直接威胁到美国本土",
+      "intro": "美国总统特朗普为其对古巴发动的袭击辩护，声称哈瓦那政府一直在秘密推进一项武器计划，对“美国的国土构成直接威胁”。 “古巴一直在秘密推进一项武器计划，制造...",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-28/detail-inkftity5928126.d.html",
+      "time": "1798473087"
+    },
+    {
+      "title": "万斯对美国打击古巴没有异议",
+      "intro": "据一位了解美国副总统万斯想法的人士称，由于此次打击行动规模有限，万斯对袭击古巴没有异议。 该记者称，万斯一直获得有关打击行动的情况通报...",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-28/detail-inkftcna6045422.d.html",
+      "time": "1798471032"
+    },
+    {
+      "title": "特朗普称愿与古巴进行短暂谈判 之后将采取行动",
+      "intro": " 美国总统特朗普在棕榈滩举行的新闻发布会上表示：“为了保护和捍卫美国人民，我们始终不排除任何选项。我们愿意与他们谈一小段时间，但之后我们将采取行动。”",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-28/detail-inkftcmx5143066.d.html",
+      "time": "1798470992"
+    },
+    {
+      "title": "AMC本月涨幅超过26%",
+      "intro": " AMC（AMC Entertainment Holdings）本月迄今上涨超过 26%，创下 7 月以来最佳月度表现；当时这家电影放映公司曾大涨 48%。",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-28/detail-inkftcna6039991.d.html",
+      "time": "1798470477"
+    },
+    {
+      "title": "Fundstrat的马克・牛顿称，标普500已见底",
+      "intro": " Fundstrat 技术策略主管马克・牛顿表示，本月早些时候的压力曾使标普 500 指数年内一度转跌，但此后该指数有望进一步上涨。",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-28/detail-inkftcmx5134492.d.html",
+      "time": "1798470117"
+    },
+    {
+      "title": "美国银行认为，SS&C科技在2026年跑输市场后有望反弹",
+      "intro": " 美国银行表示，金融科技软件提供商 SS&amp;C Technologies（SSNC）因市场对人工智能快速发展的担忧而承压，但股价有望反弹。",
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-28/detail-inkftcne1661690.d.html",
+      "time": "1798469996"
+    }
+  ]
 }
